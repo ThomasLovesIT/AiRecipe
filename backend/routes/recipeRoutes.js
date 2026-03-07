@@ -1,17 +1,25 @@
 import express from 'express'
-
+import {
+    generateRecipe,
+    tweakRecipe,
+    saveRecipe,
+    getRecipes,
+    getRecipeById,
+    deleteRecipe,
+    toggleFavorite
+}from '../controllers/recipeController.js'
 
 
 const router = express.Router()
 
 //Public Routes
-router.post('/recipes/genereate', generateRecipe )
-router.post('/recipes/tweak', tweakRecipe )
+router.post('/generate', generateRecipe )
+router.post('/tweak', tweakRecipe )
 
-router.post('/recipes', saveRecipe )
-router.get('/recipes', getAllRecipe )
-router.get('/recipes/:id', getRecipe )
-router.delete('/recipes/:id', deleteRecipe )
-router.patch('/recipes/:id/favorite', favoriteRecipe )
+router.post('/', saveRecipe )
+router.get('/', getRecipes )
+router.get('/:id', getRecipeById )
+router.delete('/:id', deleteRecipe )
+router.patch('/:id/favorite', toggleFavorite )
 
 export default router
