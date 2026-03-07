@@ -43,7 +43,7 @@ try{
         success:true,
         _id: user._id,
         username: user.username,
-        token: token,
+
     })
 } catch (error) {
     next(error)
@@ -80,7 +80,7 @@ try{
             email: user.email,
             createdAt: user.createdAt,
           },
-          token,
+       
           message: 'Success login'
         },
     })
