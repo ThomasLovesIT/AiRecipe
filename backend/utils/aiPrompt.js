@@ -76,11 +76,14 @@ Rules you must strictly follow:
 //    - Max total cooking time: 25 minutes"
 // ─────────────────────────────────────────────────────────────────────────────
 export const buildRecipePrompt = ({
-  ingredients = [],        // array of strings e.g. ["chicken", "rice", "garlic"]
-  cookingMethod = 'any',   // e.g. "air_fryer"
-  calorieLimit = 600,      // number e.g. 500
-  cookingTimeMinutes = 30, // number e.g. 25
-  imageDescription = null, // string from Gemini vision, or null if no photo
+  ingredients = [],          // array of strings e.g. ["chicken", "rice", "garlic"]
+  cookingMethod = 'any',     // e.g. "air_fryer"
+  calorieLimit = 600,        // number e.g. 500
+  cookingTimeMinutes = 30,   // number e.g. 25
+  imageDescription = null,   // string from Gemini vision, or null if no photo
+  dishRequest = null,        // e.g. "lava cake" — specific dish the user wants
+  missingIngredients = [],   // ingredients the user confirmed they DON'T have
+  hasMissingRequired = false, // true if any KEY ingredients are missing
 }) => {
 
   // If the user typed ingredients, join them into a readable list.
@@ -97,8 +100,32 @@ export const buildRecipePrompt = ({
     ? `Ingredients detected from my fridge/pantry photo: ${imageDescription}. Extra ingredients I mentioned: ${ingredientList}.`
     : `Available ingredients: ${ingredientList}.`;
 
+  // ── Dish request section ───────────────────────────────────────────────────
+  // Only included if the user typed a specific dish they want.
+  // We balance both equally: try to make the requested dish, but adapt
+  // intelligently to what ingredients the user actually has.
+  let dishSection = '';
+  if (dishRequest) {
+    dishSection = `\nThe user specifically wants to make: "${dishRequest}".`;
+
+    // If the user confirmed they're missing some ingredients, tell Gemini
+    // what's missing so it can substitute them intelligently.
+    if (missingIngredients.length > 0) {
+      dishSection += `\nThey do NOT have: ${missingIngredients.join(', ')}.`;
+      dishSection += ` Please substitute these with the best available alternatives.`;
+    }
+
+    // If KEY ingredients are missing, warn Gemini the dish may need to differ
+    if (hasMissingRequired) {
+      dishSection += `\nNote: Some key ingredients are missing, so the result may be a variation of ${dishRequest} rather than the classic version. That is acceptable — make the best version possible with what's available.`;
+    }
+
+    // Remind Gemini to balance both the dish request and the available ingredients
+    dishSection += `\nBalance both: try to honour the requested dish while using the available ingredients as much as possible.`;
+  }
+
   // Return the full assembled prompt string
-  return `${ingredientSection}
+  return `${ingredientSection}${dishSection}
 
 Create ONE recipe with these strict constraints:
 - Cooking method: ${cookingMethod} ONLY — do not reference any other heat source or equipment

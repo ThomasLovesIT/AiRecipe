@@ -7,6 +7,7 @@ import connectDB from './config/db.js'
 import authRoutes from './routes/authRoutes.js'
 import errorhandler from './middleware/errorHandler.js'
 import recipeRoutes from './routes/recipeRoutes.js'
+
 const app = express()
 
 connectDB()

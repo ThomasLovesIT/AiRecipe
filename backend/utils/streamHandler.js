@@ -52,10 +52,19 @@ export const streamToClient = async (stream, res) => {
     // "for await" waits for each chunk, processes it, then moves to the next.
     for await (const chunk of stream) {
   
-      // chunk.text() extracts the text content from this chunk.
-      // The ?. is optional chaining — returns undefined if .text doesn't exist.
-      // ?? '' means "use empty string as fallback if undefined"
-      const delta = chunk.text?.() ?? '';
+  
+     // Safely extract text whether chunk.text is a function (old SDK) or a string (new SDK)
+    let delta = '';
+    if (typeof chunk.text === 'function') {
+      delta = chunk.text() || '';
+    } else if (typeof chunk.text === 'string') {
+      delta = chunk.text;
+    }
+
+    // New SDK sometimes puts the string directly inside chunk.candidates
+    if (!delta && chunk.candidates?.[0]?.content?.parts?.[0]?.text) {
+      delta = chunk.candidates[0].content.parts[0].text;
+    }
   
       if (delta) {
         // Add this chunk to our running total

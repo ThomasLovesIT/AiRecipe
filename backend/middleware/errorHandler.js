@@ -32,6 +32,9 @@ const errorHandler = (err, req, res, next) => {
         statusCode = 401;
     }
 
+    if (res.headersSent) {
+        return next(err);
+      }
     // --- CRITICAL FIX IS HERE ---
     // You were missing this part, so Postman was waiting forever.
     res.status(statusCode).json({

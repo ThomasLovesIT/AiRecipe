@@ -2,7 +2,8 @@
 // IMPORTS
 // ─────────────────────────────────────────────────────────────────────────────
 
-
+// GoogleGenAI is the official Gemini SDK — we use it to send prompts and
+// receive streamed responses from the Gemini model
 import { GoogleGenAI } from '@google/genai';
 
 // Our Mongoose model — used when saving/reading recipes from MongoDB
@@ -38,7 +39,7 @@ const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
 // The model we're using. 'gemini-2.0-flash' is fast and cheap — good for
 // streaming recipe generation. Swap to 'gemini-1.5-pro' if you need higher quality.
-const MODEL = 'gemini-2.0-flash';
+const MODEL = 'gemini-2.5-flash';
 
 // ─────────────────────────────────────────────────────────────────────────────
 // POST /api/recipes/generate
@@ -62,6 +63,14 @@ export const generateRecipe = async (req, res, next) => {
       calorieLimit = 600,      // e.g. 500 — the max calories per serving
       cookingTimeMinutes = 30, // e.g. 20 — the max time the user has to cook
       imageUrl = null,         // base64 string if user uploaded a fridge photo, otherwise null
+
+      // ── Dish request fields (from the "Specific dish" collapsible + checklist modal) ──
+      // dishRequest       — the specific dish the user wants e.g. "lava cake"
+      // missingIngredients — items they confirmed they DON'T have from the checklist
+      // hasMissingRequired — true if any KEY ingredients are missing
+      dishRequest = null,
+      missingIngredients = [],
+      hasMissingRequired = false,
     } = req.body;
 
     // --- Step 2: Handle fridge/pantry photo (optional) ---
@@ -98,7 +107,10 @@ export const generateRecipe = async (req, res, next) => {
       cookingMethod,
       calorieLimit,
       cookingTimeMinutes,
-      imageDescription, // null if no photo was uploaded
+      imageDescription,       // null if no photo was uploaded
+      dishRequest,            // null if user didn't type a specific dish
+      missingIngredients,     // empty array if no checklist was shown
+      hasMissingRequired,     // false if all key ingredients are present
     });
 
     // --- Step 4: Call Gemini with streaming enabled ---
