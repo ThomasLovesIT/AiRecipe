@@ -27,7 +27,11 @@ const userSchema = new mongoose.Schema(
     },
     avatar: {
       type: String,
-      default: null, // Cloudinary URL
+      default: null, // Cloudinary secure URL — used to display the profile photo
+    },
+    avatarPublicId: {
+      type: String,
+      default: null, // Cloudinary public_id — used to DELETE the old photo when replaced
     },
     preferences: {
       defaultCookingMethod: {
@@ -59,27 +63,23 @@ const userSchema = new mongoose.Schema(
 );
 
 // Hash password before saving
-userSchema.pre('save', async function () {
-  
-  // Just return; do not call next()
+userSchema.pre('save', async function() {
   if (!this.isModified('password')) {
-      return;
-  }
-try{
-  const salt = await bcrypt.genSalt(10);
-  this.password = await bcrypt.hash(this.password, salt);
-}catch (error) {
- throw error
-}
+    return;
+  };
+  try{
 
   
-  // The function finishes here automatically, no need for next()
+  const salt = await bcrypt.genSalt(10)
+  this.password = await bcrypt.hash(this.password, salt);
+}catch(err){
+throw err
+}
 });
 
-
 // Instance method to compare passwords
-userSchema.methods.comparePassword = async function (enteredPassword) {
-  return await bcrypt.compare(enteredPassword, this.password);
+userSchema.methods.comparePassword = async function (candidatePassword) {
+  return await bcrypt.compare(candidatePassword, this.password);
 };
 
 // Remove sensitive fields when converting to JSON

@@ -43,10 +43,17 @@ try{
         success:true,
         _id: user._id,
         username: user.username,
+        tokenAuthoritizaton: token
 
     })
 } catch (error) {
-    next(error)
+    console.error("Register Error:", error); // This prints the REAL error in your terminal
+        
+    // Send a 500 error directly instead of using next(error)
+    res.status(500).json({ 
+        success: false, 
+        message: error.message || 'Server Error during registration' 
+    });
 }
 }
 

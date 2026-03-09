@@ -23,6 +23,6 @@ router.get('/', getRecipes )
 router.get('/:id', getRecipeById )
 router.delete('/:id', deleteRecipe )
 router.patch('/:id/favorite', toggleFavorite )
-router.patch('/:id/result-photo', resultPhotoUpload, uploadResultPhoto);
+router.patch('/:id/result-photo', resultPhotoUpload);
 
 export default router

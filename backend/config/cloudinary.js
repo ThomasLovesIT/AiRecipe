@@ -15,7 +15,8 @@
 // Cloudinary's npm package exports multiple API versions.
 // We import 'v2' (version 2) which is the current stable version,
 // and rename it to 'cloudinary' so it's easier to reference throughout the file.
-import { v2 as cloudinary } from 'cloudinary';
+import pkg from 'cloudinary';
+const { v2: cloudinary } = pkg;
 
 // Configure the Cloudinary instance with our account credentials.
 // All three values come from your Cloudinary Dashboard:
