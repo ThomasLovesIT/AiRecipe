@@ -87,7 +87,7 @@ try{
             email: user.email,
             createdAt: user.createdAt,
           },
-       
+          token,
           message: 'Success login'
         },
     })
