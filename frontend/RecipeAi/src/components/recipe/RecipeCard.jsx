@@ -7,6 +7,12 @@ import SubstitutionsPanel from './SubstitutionsPanel';
 export default function RecipeCard({ recipe, onSave, isSaved }) {
   if (!recipe) return null;
 
+  // Calculate safe time fallback
+  const safeTime = recipe.cookingTimeMinutes || '--';
+
+  // Safe method fallback
+  const safeMethod = recipe.cookingMethod || recipe.method;
+
   return (
     <div className="bg-white dark:bg-zinc-900 rounded-[32px] overflow-hidden shadow-xl shadow-zinc-200/20 dark:shadow-black/40 border border-zinc-100 dark:border-zinc-800 transition-colors">
       
@@ -25,29 +31,40 @@ export default function RecipeCard({ recipe, onSave, isSaved }) {
         </h2>
         
         <p className="text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed mb-6">
-          {recipe.description}
+          {recipe.description || ''}
         </p>
 
         {/* Info row */}
-        <div className="flex items-center gap-6 pb-6 border-b border-zinc-100 dark:border-zinc-800">
+        <div className="flex flex-wrap items-center gap-4 sm:gap-6 w-full pb-6 border-b border-zinc-100 dark:border-zinc-800">
+          
+          {/* Time */}
           <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
             <Clock className="w-4 h-4 text-amber-500" />
-            <span className="text-sm font-semibold">{recipe.cookingTimeMinutes}m</span>
+            <span className="text-sm font-semibold">{safeTime}m</span>
           </div>
+          
+          {/* Servings */}
           <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
             <Users className="w-4 h-4 text-amber-500" />
-            <span className="text-sm font-semibold">{recipe.servings} serves</span>
+            <span className="text-sm font-semibold">{recipe.servings || '--'} serves</span>
           </div>
-          <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300 capitalize">
-            <ChefHat className="w-4 h-4 text-amber-500" />
-            <span className="text-sm font-semibold">{recipe.cookingMethod}</span>
-          </div>
+          
+          {/* Method */}
+          {safeMethod && (
+            <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300 capitalize">
+              <ChefHat className="w-4 h-4 text-amber-500" />
+              <span className="text-sm font-semibold">{safeMethod}</span>
+            </div>
+          )}
+
         </div>
       </div>
 
       {/* Content section */}
       <div className="p-6 space-y-8">
+        
         <MacrosBadges macros={recipe.macros} />
+        
         <IngredientsList ingredients={recipe.ingredients} tools={recipe.tools} />
         <SubstitutionsPanel substitutions={recipe.substitutions} />
         <InstructionsList instructions={recipe.instructions} />

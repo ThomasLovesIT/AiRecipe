@@ -10,7 +10,7 @@ export default function GeneratorForm({ onSubmit }) {
     ingredients: [],
     cookingMethod: 'stovetop',
     cookingTimeMinutes: 30,
-    calories: 600,
+    calorieLimit: 1000, 
     dishRequest: '',
   });
 
@@ -47,11 +47,11 @@ export default function GeneratorForm({ onSubmit }) {
           min={5} max={120} step={5} unit="mins"
           onChange={(val) => updateField('cookingTimeMinutes', val)} 
         />
-        <SliderInput 
+       <SliderInput 
           label="Target Calories" 
-          value={formData.calories} 
+          value={formData.calorieLimit}           
           min={100} max={1500} step={50} unit="kcal"
-          onChange={(val) => updateField('calories', val)} 
+          onChange={(val) => updateField('calorieLimit', val)}  // FIX: was "calories"
         />
       </div>
 
