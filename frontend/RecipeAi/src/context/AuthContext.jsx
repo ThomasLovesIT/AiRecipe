@@ -1,59 +1,88 @@
-import { createContext, useState, useEffect } from 'react';
-import { getMe, loginUser, registerUser } from '../services/apiService';
+import React, { createContext, useContext, useEffect, useState } from 'react'
 
-export const AuthContext = createContext();
+const AuthContext = createContext(null)
 
-export function AuthProvider({ children }) {
-  const [user, setUser] = useState(null);
-  const [loading, setLoading] = useState(true);
+export const useAuth = () => {
+  const context = useContext(AuthContext)
+  if (!context) {
+    throw new Error('useAuth must be used within an AuthProvider')
+  }
+  return context
+}
 
-  // Check for token and fetch user on initial load
+export const AuthProvider = ({ children }) => {
+  const [user, setUser] = useState(null)
+  const [loading, setLoading] = useState(true)
+  const [isAuthenticated, setIsAuthenticated] = useState(false)
+
   useEffect(() => {
-    const fetchUser = async () => {
-      const token = localStorage.getItem('token');
+    checkAuthStatus()
+  }, [])
+
+  const checkAuthStatus = () => {
+    try {
+      const token = localStorage.getItem('token')
+      const userStr = localStorage.getItem('user')
+
       if (!token) {
-        setLoading(false);
-        return;
+        logout(false) // don't redirect yet during initial load
+        return
       }
 
-      try {
-        const response = await getMe();
-        setUser(response.data);
-      } catch (error) {
-        console.error('Failed to fetch user:', error);
-        localStorage.removeItem('token');
-      } finally {
-        setLoading(false);
+      if (token && userStr) {
+        const userData = JSON.parse(userStr)
+        setUser(userData)
+        setIsAuthenticated(true)
+      } else {
+        logout(false)
       }
-    };
+    } catch (err) {
+      console.error('Auth check failed:', err.message)
+      logout(false)
+    } finally {
+      setLoading(false)
+    }
+  }
 
-    fetchUser();
-  }, []);
+  const login = (userData, token) => {
+    localStorage.setItem('token', token)
+    localStorage.setItem('user', JSON.stringify(userData))
 
-  const login = async (email, password) => {
-    const response = await loginUser({ email, password });
-    const { token, user: userData } = response.data;
-    
-    localStorage.setItem('token', token);
-    setUser(userData);
-  };
+    setUser(userData)
+    setIsAuthenticated(true)
+  }
 
-  const register = async (name, email, password) => {
-    const response = await registerUser({ name, email, password });
-    const { token, user: userData } = response.data;
-    
-    localStorage.setItem('token', token);
-    setUser(userData);
-  };
+  const logout = (redirect = true) => {
+    localStorage.removeItem('token')
+    localStorage.removeItem('user')
 
-  const logout = () => {
-    localStorage.removeItem('token');
-    setUser(null);
-  };
+    setUser(null)
+    setIsAuthenticated(false)
+
+    if (redirect) {
+      window.location.href = '/login'
+    }
+  }
+
+  const updateUser = (updatedUserData) => {
+    const newUserData = { ...user, ...updatedUserData }
+    localStorage.setItem('user', JSON.stringify(newUserData))
+    setUser(newUserData)
+  }
+
+  const value = {
+    user,
+    loading,
+    isAuthenticated,
+    login,
+    logout,
+    updateUser,
+    checkAuthStatus
+  }
 
   return (
-    <AuthContext.Provider value={{ user, loading, login, register, logout }}>
+    <AuthContext.Provider value={value}>
       {children}
     </AuthContext.Provider>
-  );
+  )
 }

@@ -2,7 +2,8 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ChefHat, Mail, Lock, User, ArrowRight, Loader2 } from 'lucide-react';
 import toast from 'react-hot-toast';
-import { useAuth } from '../hooks/useAuth';
+import { useAuth } from '../context/AuthContext';
+import authService from '../services/authService';
 
 export default function LoginPage() {
   const [isLogin, setIsLogin] = useState(true);
@@ -25,13 +26,10 @@ export default function LoginPage() {
     setIsLoading(true);
     
     try {
-      if (isLogin) {
-        await login(formData.email, formData.password);
-        toast.success('Welcome back!');
-      } else {
-        await register(formData.name, formData.email, formData.password);
-        toast.success('Account created successfully!');
-      }
+      const serviceResponse = await authService.login(formData.email, formData.password);
+      const {user, token} = serviceResponse.data
+        login(user,token)
+        toast.success('Logged in successfully!');
       navigate('/');
     } catch (error) {
       toast.error(error.response?.data?.message || 'Authentication failed. Please try again.');
@@ -87,20 +85,20 @@ export default function LoginPage() {
             {!isLogin && (
               <div>
                 <label className="block text-sm font-medium text-zinc-700 dark:text-zinc-300 mb-1.5">
-                  Full Name
+                 username
                 </label>
                 <div className="relative">
                   <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
                     <User className="h-5 w-5 text-zinc-400" />
                   </div>
                   <input
-                    name="name"
+                    name="username"
                     type="text"
                     required={!isLogin}
-                    value={formData.name}
+                    value={formData.username}
                     onChange={handleChange}
                     className="block w-full pl-10 pr-3 py-3 border border-zinc-200 dark:border-zinc-700 rounded-xl bg-gray-50 dark:bg-zinc-950 text-zinc-900 dark:text-white placeholder-zinc-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition-all sm:text-sm"
-                    placeholder="Gordon Ramsay"
+                    placeholder="xX_ChefMaster_Xx"
                   />
                 </div>
               </div>
