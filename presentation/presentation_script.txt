@@ -1,0 +1,775 @@
+================================================================================
+  PRESENTATION SCRIPT
+  Ethics in Computing: Intellectual Property, Ownership, and Legal
+  Responsibilities in the Digital World
+  Course: Social Issues and Professional Practices in Computing
+  Date: June 2, 2026
+================================================================================
+NOTE TO PRESENTERS:
+- Each [SPEAKER X] tag marks a transition between group members.
+- Read naturally — do not rush. Pause at bullet points to let the audience read.
+- Maintain eye contact with the camera. Speak clearly and confidently.
+- Total estimated presentation time: 35–45 minutes.
+================================================================================
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 1 — TITLE SLIDE
+[SPEAKER 1]
+────────────────────────────────────────────────────────────────────────────────
+
+Good day, everyone. We would like to warmly welcome our professor and
+classmates to our group's presentation for Social Issues and Professional
+Practices in Computing.
+
+Today, we will be discussing a topic that is not only relevant to our academic
+journey, but also to our future careers as computing professionals — and that
+is: Ethics in Computing, specifically focusing on Intellectual Property, Digital
+Ownership, and Legal Responsibilities in the Digital World.
+
+This may sound like a purely legal topic, but trust us — as programmers,
+developers, and future IT professionals, this will affect every project you
+build, every line of code you write, and every product you launch.
+
+Let us get started.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 2 — TABLE OF CONTENTS
+[SPEAKER 1]
+────────────────────────────────────────────────────────────────────────────────
+
+Here is a quick overview of everything we will be covering today.
+
+We will begin with a brief introduction to Intellectual Property in Computing,
+and then move into the seven major topics: Copyright Law, Plagiarism,
+Trademarks, Ownership of Digital Works, Royalties and Licensing, Employee
+Ownership Rules, and Patent Application here in the Philippines.
+
+After that, we will be discussing ten landmark local Philippine IP cases —
+real court decisions that shaped how IP law is applied in our country.
+
+And finally, we will walk through practical scenarios, share an ethical
+analysis, and wrap things up with our group's reflections and key takeaways.
+
+We have a lot of ground to cover, so let us dive right in.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 3 — INTRODUCTION
+[SPEAKER 1]
+────────────────────────────────────────────────────────────────────────────────
+
+When we think about computing, we often think about algorithms, databases,
+and system design. But there is another layer to this field that is just as
+important — and that is understanding who owns what we create, and what the
+law says about it.
+
+Intellectual Property, or IP, refers to creations of the mind. These can be
+inventions, literary works, designs, symbols, names, and images used in
+commerce. In the digital world, this includes software code, mobile
+applications, websites, databases, and digital content.
+
+In the Philippines, the primary law governing intellectual property is
+Republic Act No. 8293, also known as the Intellectual Property Code of the
+Philippines, which took effect on January 1, 1998.
+
+The office responsible for overseeing and administering IP rights in our
+country is the Intellectual Property Office of the Philippines, or IPOPHL.
+They handle the registration of patents, trademarks, and copyright
+certificates.
+
+Understanding IP is not optional for computing professionals. It is a core
+ethical and legal responsibility that every one of us must take seriously.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 4 — COPYRIGHT LAW
+[SPEAKER 2]
+────────────────────────────────────────────────────────────────────────────────
+
+Let us now talk about the first and perhaps most common form of intellectual
+property protection — Copyright Law.
+
+By definition, copyright is the exclusive legal right granted to the creator
+of an original work. This means the creator has the sole authority to
+reproduce, distribute, perform, or display that work. What makes copyright
+unique under Philippine law is that it is automatic — the moment you create
+an original work, it is already protected. You do not need to register it,
+though registration does provide additional legal benefits.
+
+Under Section 213 of RA 8293, copyright protection lasts for the author's
+lifetime plus fifty years after their death.
+
+Now, in terms of rights, creators have two types: moral rights and economic
+rights. Moral rights include the right to be identified as the author and the
+right to object to any distortion or modification of your work. Economic
+rights, on the other hand, cover reproduction, distribution, and creating
+derivative works — these can be transferred or licensed.
+
+So what can be protected by copyright in computing? Quite a lot, actually —
+computer programs and source code, literary and artistic works, musical
+compositions, audiovisual content like games and films, databases, and even
+architectural drawings.
+
+Now, what happens when someone violates copyright? That is called copyright
+infringement. In computing, this can include copying software without a
+license, distributing pirated content online, using another person's code
+without attribution, or republishing someone's program under your own name.
+
+Copyright infringement is not just unethical — it carries civil and criminal
+penalties under Philippine law.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 5 — PLAGIARISM IN COMPUTING
+[SPEAKER 2]
+────────────────────────────────────────────────────────────────────────────────
+
+Moving on to our second topic — Plagiarism in Computing.
+
+Plagiarism is the act of presenting someone else's work, ideas, or code as
+your own without proper acknowledgment. In computing, this goes beyond just
+copying an essay. It extends to copying source code, algorithms, documentation,
+and digital designs.
+
+There are actually several types of plagiarism that we should be aware of.
+
+The most straightforward is Direct Plagiarism — that is simply copying and
+pasting code verbatim without crediting the source. Then there is Paraphrasing
+Plagiarism, where you reword someone else's code or content with minor changes
+but still claim it as original. Mosaic Plagiarism is when you mix copied
+snippets from multiple sources to make it look original. There is also
+Self-Plagiarism, which is resubmitting your own previous work without
+disclosure. And finally, Accidental Plagiarism — where someone simply forgets
+to cite their sources properly.
+
+The consequences of plagiarism are serious on multiple levels. Academically,
+you could receive a failing grade or even face expulsion. Professionally, it
+can lead to termination or legal liability. And of course, it causes
+significant reputational damage.
+
+So how do we prevent it? Simple — always properly cite your sources using
+formats like APA or IEEE. Use plagiarism detection tools like Turnitin, or for
+code specifically, a tool called MOSS — which stands for Measure of Software
+Similarity. And most importantly, make it a habit to write original code and
+truly understand what you are implementing before submitting it.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 6 — TRADEMARK
+[SPEAKER 3]
+────────────────────────────────────────────────────────────────────────────────
+
+Next, let us talk about Trademarks.
+
+Under Section 121 of RA 8293, a trademark is any visible sign — a word, name,
+symbol, logo, or combination of these — that is capable of distinguishing the
+goods or services of one enterprise from another. Think of the Apple logo, the
+Windows start button, or the Google color scheme. These are all trademarks.
+
+In the world of software and computing, trademarks are incredibly important.
+They identify your brand, build user trust, prevent consumer confusion, and
+give you legal grounds to stop others from copying your brand identity.
+
+Trademarks in computing can include app icons, brand names, domain names,
+and even UI design elements that are distinctive enough to be considered
+trade dress.
+
+When it comes to disputes, the Philippine Supreme Court has made it very clear
+in multiple cases that trademarks protect both businesses and consumers against
+confusion. We will see specific examples of this in our cases section later.
+
+To register a trademark in the Philippines, you file with IPOPHL, conduct a
+clearance search to make sure your mark is not already in use, and if approved,
+you get ten years of protection — which you can renew indefinitely.
+
+Once pending, you can use the ™ symbol. Once registered, you use the ® symbol.
+
+A very important reminder: registering a trademark does NOT automatically mean
+you own it. The courts have consistently ruled that it is prior use that
+establishes ownership — not just filing first.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 7 — OWNERSHIP OF DIGITAL WORKS
+[SPEAKER 3]
+────────────────────────────────────────────────────────────────────────────────
+
+Now let us get into something that is very relevant for us as computing
+students — the question of who actually owns the software, code, or digital
+product that we create.
+
+The general rule under Philippine IP law is that the creator or author is the
+first and original owner of the copyright. This applies to software, digital
+art, system designs, websites, and more. Moral rights, such as the right to
+be credited as the author, can never be waived or transferred — they belong
+to you forever.
+
+However, things get more complicated in professional settings.
+
+When multiple people create something together, it is considered a joint work,
+and all authors share the copyright equally. When a work is created as part of
+employment — what we call a work made for hire — the employer typically owns
+the IP, not the employee. When a work is commissioned under a specific contract,
+ownership is determined by what is written in that agreement.
+
+For open-source contributions, ownership is governed by the specific open-source
+license attached to the project.
+
+Here is a practical scenario: A programmer develops a mobile app while employed
+by a software company. If that app falls within the scope of their regular job
+duties and was built using company resources and time, the employer generally
+owns it — unless the employment contract says otherwise.
+
+This is why it is so important to read your contracts carefully before you sign.
+
+When it comes to co-ownership, all co-owners must consent before the work can
+be transferred or sold. However, each co-owner may individually exploit the
+work, and profits are shared proportionally. Disputes between co-owners are
+typically resolved through the courts or mediation.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 8 — ROYALTY AND LICENSING
+[SPEAKER 4]
+────────────────────────────────────────────────────────────────────────────────
+
+Let us talk about how creators actually earn from their intellectual property —
+and that brings us to Royalties and Licensing.
+
+A royalty is simply a payment made to the IP owner in exchange for permission
+to use their work. A license is the formal legal permission that an IP owner
+grants to another party, specifying how, where, and for how long their work
+can be used.
+
+There are several types of licenses. An exclusive license means only one
+licensee gets to use the work. A non-exclusive license allows multiple parties
+to use it simultaneously. A compulsory license is one required by law in cases
+of public interest. And of course, open-source licenses allow free use but
+often come with conditions — for example, you must share modifications, or
+you must credit the original author.
+
+One thing many people overlook is the difference between commercial and personal
+use. Commercial use typically requires a paid license, while personal use is
+often free or low-cost. And here is something important — freeware is not the
+same as open-source. Just because software is free to use does not mean you can
+modify it or distribute it.
+
+In practice, royalties in computing look like: software subscription fees from
+SaaS products, revenue splits from game asset marketplaces, music streaming
+payouts to artists, and the well-known 70/30 split between developers and app
+stores like Google Play and the App Store.
+
+Under RA 8293, IPOPHL can mediate licensing disputes, and in cases of public
+interest, the government can actually mandate compulsory licensing. And
+regardless of any licensing arrangement, the author always retains their
+moral rights.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 9 — EMPLOYEE OWNERSHIP RULES
+[SPEAKER 4]
+────────────────────────────────────────────────────────────────────────────────
+
+This brings us to one of the most practically important topics for us as
+future employees in the tech industry — Employee Ownership Rules.
+
+Under Philippine IP law, specifically Section 178 of RA 8293, the ownership
+of a work created during employment may depend on a key question: Was it part
+of the employee's regular duties?
+
+This is the foundation of what lawyers call the Work-for-Hire Doctrine.
+
+If you created the work as part of your regular job, using company time and
+company resources, then your employer typically owns it. If you created it
+under a specific commission or freelance contract, then ownership depends on
+what the contract says. But if you worked on a personal project entirely on
+your own time, with your own computer and no company resources involved, then
+you own it.
+
+As future computing professionals, here are some best practices you should
+keep in mind. First — read your employment contract very carefully before
+you sign it. Pay close attention to IP assignment clauses. Second — document
+your personal projects separately from your work projects. Keep records of
+when you worked on them and what resources you used. Third — if you have a
+side project, seek written agreements with your employer clarifying ownership.
+
+From the company's perspective, most technology companies require employees
+to sign IP assignment clauses, meaning anything you build on the job belongs
+to the company. Using company computers — even for personal projects — can
+potentially transfer IP ownership. Trade secrets are separately protected under
+law. And Non-Disclosure Agreements, or NDAs, are commonly used to supplement
+these IP protections.
+
+Violating employee IP rules can result in both civil lawsuits and criminal
+charges. Do not take these lightly.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 10 — PATENT APPLICATION IN THE PHILIPPINES
+[SPEAKER 5]
+────────────────────────────────────────────────────────────────────────────────
+
+Now let us discuss Patents — one of the most powerful but least understood
+forms of IP protection, especially in computing.
+
+A patent is an exclusive right granted for an invention — whether a product or
+a process — that provides a new way of doing something or a new technical
+solution to a problem. In the Philippines, patents are governed by RA 8293 and
+administered by IPOPHL.
+
+For an invention to be patentable, it must meet three requirements. First —
+Novelty. The invention must not have been previously disclosed to the public
+anywhere in the world. Second — Inventive Step. It must not be obvious to a
+person who is skilled in the relevant field. And third — Industrial
+Applicability. It must be useful and applicable in some form of industry.
+
+When it comes to software and computing, a system or process may be patentable
+if it has a clear technical character — meaning it solves a technical problem
+in a novel and non-obvious way.
+
+However, not everything can be patented. Pure discoveries, scientific theories,
+mathematical methods, mental acts, and business methods on their own are
+generally not patentable. Aesthetic creations are better protected under
+copyright.
+
+So how do you apply for a patent in the Philippines? Here are the steps.
+
+First, conduct a patent search at IPOPHL to make sure your invention is truly
+novel. Second, prepare a complete written description of your invention along
+with your claims — these are the parts of the invention you want protected.
+Third, file your application at IPOPHL, either online or in person. Fourth,
+pay the required filing and examination fees. Fifth, undergo a formal and
+substantive examination process. Sixth, the application is published in the
+Official Gazette for public opposition. And finally, if everything is in order,
+you will be granted Letters Patent — giving you exclusive rights for twenty
+years from the filing date.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 11 — PHILIPPINE IP CASES, PART 1 (Cases 1–5)
+[SPEAKER 5]
+────────────────────────────────────────────────────────────────────────────────
+
+We are now moving into one of the most important parts of our presentation —
+real Philippine IP cases. These are not hypothetical scenarios; these are
+actual decisions made by Philippine courts and government agencies that have
+shaped how IP law works in our country.
+
+Let us go through the first five cases.
+
+--- CASE 1: La Concepcion College vs. Catabijan (2013) ---
+
+The first case is La Concepcion College versus Catabijan, decided in 2013 under
+IPV No. 10-2009-00009 by the Intellectual Property Office of the Philippines.
+
+Author and publisher Raymund Sta. Maria Catabijan filed a complaint against
+La Concepcion College after discovering that the school had directly copied
+his educational workbooks and sold reproductions to its students. A side-by-side
+comparison confirmed the copying.
+
+The IPOPHL ruled in favor of Catabijan. The school was ordered to pay
+₱608,450 in damages and was permanently banned from publishing, selling, or
+distributing copies of the author's materials.
+
+The significance of this case is clear: educational institutions are not
+exempt from copyright law. Reproducing textbooks or workbooks without
+authorization is a serious violation — even when the intent is to provide
+affordable materials to students.
+
+--- CASE 2: Cyma Restaurant Trademark Case (2023) ---
+
+The second case is the Cyma Restaurant Trademark dispute, decided by the
+Supreme Court on January 23, 2023, under G.R. No. 205699.
+
+Two partners — Zulueta and Goco — co-founded the Cyma Greek restaurant chain.
+Zulueta later filed a trademark application for "CYMA & LOGO" without his
+partner's knowledge, trying to claim sole ownership of the brand.
+
+The Supreme Court ruled that Zulueta's application was made in bad faith. The
+Court held that trademark applications tainted with bad faith or fraud are
+void from the beginning — what the law calls void ab initio.
+
+The key principle here: it is not the registration that gives you ownership
+of a trademark. It is prior use. And using your position as a partner to
+steal a jointly-used trademark is considered an act of bad faith.
+
+--- CASE 3: Kho vs. Court of Appeals (2002) ---
+
+The third case is Kho versus the Court of Appeals, G.R. No. 115758, decided
+on March 19, 2002.
+
+Elidad Kho, owner of KEC Cosmetics, claimed she owned copyrights and patents
+over the product name and packaging of a cosmetic cream called "Chin Chun Su."
+She used these to try to prevent competitors from selling similar products.
+
+The Supreme Court ruled against her and established a landmark principle:
+trademark, copyright, and patent are completely distinct and separate from one
+another. The protection of one cannot be used interchangeably with the others.
+
+She had copyright over the artwork on the label — not over the trademark name.
+She had a patent on the formula — not over the packaging. Because she could not
+prove prior trademark use, she had no grounds for an injunction.
+
+This case is essential reading for every computing professional. Just because
+you own one type of IP protection does not mean you own all related rights.
+
+--- CASE 4: Pearl & Dean vs. Shoemart (2003) ---
+
+The fourth case is Pearl & Dean versus Shoemart and North Edsa Marketing,
+G.R. No. 148222, decided on August 15, 2003.
+
+Pearl & Dean created illuminated advertising light boxes and registered
+copyrights for the technical drawings. They also used the trademark "Poster Ads."
+Shoemart had similar light boxes manufactured and installed in their malls.
+
+The Supreme Court ruled in favor of Shoemart. The Court clarified that a
+copyright over an engineering drawing does not automatically extend to
+protect the physical object or product built from that drawing. To protect
+the light box itself as an industrial article, Pearl & Dean would have needed
+to apply for a separate patent.
+
+Their "Poster Ads" trademark was also found to be too generic to deserve
+exclusive protection.
+
+This case taught the entire Philippine IP community the critical distinction
+between what you can protect with copyright versus what requires a patent.
+
+--- CASE 5: Jessie Ching vs. William Salinas (2005) ---
+
+The fifth case is Jessie Ching versus William Salinas, G.R. No. 161295,
+decided on June 29, 2005.
+
+Jessie Ching, a manufacturer, claimed copyright protection over his "Leaf
+Spring Eye Bushing for Automobile" — a plastic automotive part. He sought to
+stop competitors from producing similar items.
+
+The Supreme Court ruled that automotive parts like this are utility models —
+industrial articles designed to perform a technical function. Utility models
+cannot be protected by copyright. They must be protected through a patent.
+Copyright is reserved for literary and artistic works, not industrial articles.
+
+This case clarified a very important boundary: just because something is
+original and creative does not mean it qualifies for copyright. The nature
+of the work determines the type of protection available.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 12 — PHILIPPINE IP CASES, PART 2 (Cases 6–10)
+[SPEAKER 1]
+────────────────────────────────────────────────────────────────────────────────
+
+Let us continue with the remaining five cases.
+
+--- CASE 6: Phil Pharmawealth vs. Pfizer (2010) ---
+
+The sixth case is Philippine Pharmawealth versus Pfizer, G.R. No. 167715,
+decided on November 17, 2010.
+
+Pfizer held Philippine Letters Patent No. 21116 over Sulbactam Ampicillin,
+the antibiotic marketed as Unasyn. The patent was valid from 1987 to 2004.
+In 2003, Pfizer discovered that Pharmawealth was bidding to supply the same
+drug to hospitals without their consent, so they filed for an injunction.
+
+The Supreme Court tackled a very interesting question: Can a court grant an
+injunction to protect a patent that has already expired? The Court said no —
+injunctive relief cannot extend beyond the patent's term.
+
+Additionally, the Court found Pfizer guilty of forum shopping — filing the
+same complaint in two different courts at the same time, which is a prohibited
+legal practice in the Philippines.
+
+This case reminds us that IP rights have limits — in both scope and duration.
+Abusing the legal system to extend those rights is not permitted.
+
+--- CASE 7: Godines vs. Court of Appeals (1993) ---
+
+The seventh case is Pascual Godines versus the Court of Appeals,
+G.R. No. 97343, decided on September 13, 1993.
+
+Godines manufactured a power tiller that was substantially similar to one
+patented by SV-Agro Enterprises. Godines argued that his design was different
+enough to not constitute infringement.
+
+The Supreme Court disagreed and established the two tests for determining
+patent infringement in the Philippines.
+
+The first test is Literal Infringement — does the accused product copy the
+exact claims stated in the patent?
+
+The second test is the Doctrine of Equivalents — even if it is not an exact
+copy, does the accused product perform substantially the same function, in
+substantially the same way, to achieve substantially the same result?
+
+Godines' power tiller passed both tests for infringement. His petition was
+dismissed.
+
+This doctrine is very significant because it prevents infringers from simply
+making minor tweaks to a patented design and claiming it is a different product.
+
+--- CASE 8: Creser Precision Systems vs. Court of Appeals (1998) ---
+
+The eighth case is Creser Precision Systems versus the Court of Appeals,
+G.R. No. 118708, decided on February 2, 1998.
+
+Floro International Corporation held a patent on an aerial fuze design for
+the Armed Forces of the Philippines. Creser Precision Systems had submitted
+similar fuze samples to the AFP for testing without a license from Floro,
+planning to manufacture and sell them commercially.
+
+The Court of Appeals ruled in favor of Floro. The Supreme Court affirmed.
+The ruling established a clear principle: only the patent holder or their
+authorized assignees and licensees have the right to sue for patent
+infringement. An unpatented inventor — no matter how original their work —
+has no legal cause of action for infringement.
+
+In other words, if you want legal protection, you must actually obtain the
+patent. Good intentions and actual creation are not enough.
+
+--- CASE 9: TVJ vs. TAPE Inc. — The Eat Bulaga Trademark Case (2023) ---
+
+The ninth case is one of the most widely discussed IP disputes in recent
+Philippine history — the Eat Bulaga trademark battle between Tito Sotto, Vic
+Sotto, and Joey de Leon, known as TVJ, versus Television and Production
+Exponent, or TAPE Incorporated.
+
+The dispute centered on ownership of the iconic brand name "Eat Bulaga!" —
+one of the longest-running noontime variety shows in Philippine television
+history.
+
+TAPE had registered the trademark "Eat Bulaga" and "EB." However, TVJ argued
+that they were the original creators of the brand. Joey de Leon testified that
+he coined the phrase "Eat Bulaga!" by combining the child's game "it bulaga"
+with the word "eat," since the show aired during lunchtime.
+
+In December 2023, the IPOPHL Bureau of Legal Affairs ruled in favor of TVJ
+and ordered the cancellation of TAPE's trademark registrations.
+
+The ruling reinforced the same principle we saw in the Cyma case: it is not
+registration that confers trademark ownership — it is actual prior use and
+creation. Registration only formalizes a right that already exists.
+
+--- CASE 10: EdCrisch vs. UPFA — The Textbook Copyright Case (2020) ---
+
+The tenth and final case is EdCrisch International Incorporated versus the
+University Press of First Asia, or UPFA, decided by the Makati Regional Trial
+Court in November 2020.
+
+UPFA published a Philippine history textbook in 2002. In 2009, they discovered
+that EdCrisch and its Singapore-based partner Alkem Company had published a
+textbook in 2006 — under a Department of Education procurement program —
+that copied approximately 90 percent of UPFA's content.
+
+After an eleven-year legal battle, the court ruled in favor of UPFA. EdCrisch
+and Alkem were ordered to pay ₱9.3 million in damages and were permanently
+prohibited from publishing, distributing, or selling the infringing textbook.
+
+This case is particularly alarming because the copying happened in the
+educational sector — an industry that should be upholding the highest
+standards of academic integrity. It also demonstrates that copyright
+infringement cases in the Philippines do get resolved, even if it takes years.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 13 — REAL-WORLD SCENARIOS
+[SPEAKER 2]
+────────────────────────────────────────────────────────────────────────────────
+
+Now, let us apply what we have learned to six practical scenarios that
+computing professionals commonly encounter.
+
+SCENARIO 1 — Mobile App Ownership
+A programmer develops a mobile app while employed at a software company.
+Who owns the app?
+
+Based on what we have discussed, if the app was developed as part of the
+programmer's regular duties, using company time and resources, the employer
+owns it. This is the Work-for-Hire doctrine in action. The lesson? Read your
+contract and negotiate IP clauses before you start work.
+
+SCENARIO 2 — Game Asset Copyright
+A game developer uses copyrighted music or images in their game without
+permission. Is that acceptable?
+
+Absolutely not. This is copyright infringement — even if it is "just a game"
+or "just a school project." The lesson is to always use Creative Commons or
+properly licensed assets, or create your own original content.
+
+SCENARIO 3 — Software Piracy
+An organization installs unlicensed software on multiple computers to save
+on costs. What is the legal risk?
+
+This is a clear violation of copyright law. The organization faces both civil
+liability and potential criminal charges under RA 8293. The lesson: use genuine
+software, or switch to open-source alternatives — there are excellent free
+options available for almost every professional need.
+
+SCENARIO 4 — Trademark Conflict
+Two startups register mobile apps with identical or highly similar names and
+logos. Who wins?
+
+Under Philippine law, the party who can prove prior use of the mark has
+priority. Registering first does not automatically win — especially if done
+in bad faith with knowledge of the other party's existing use. Always conduct
+an IPOPHL trademark search before finalizing your brand.
+
+SCENARIO 5 — Student Code Plagiarism
+A student finds a solution on GitHub, copies the code, and submits it as their
+own original work. Is this plagiarism?
+
+Yes, absolutely. This is both academic dishonesty and potentially an IP
+violation, depending on the license of the repository. Always properly cite
+your sources, and more importantly, develop the habit of writing and
+understanding your own code.
+
+SCENARIO 6 — Patenting an AI System
+A group of students creates a unique AI-based attendance monitoring system.
+Can they patent it?
+
+Yes — if the system meets the three requirements: novelty, inventive step, and
+industrial applicability. To pursue this, they should document their development
+process from day one and file an application with IPOPHL. The sooner you file,
+the better, because patents are granted on a first-to-file basis in the
+Philippines.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 14 — ETHICAL ANALYSIS
+[SPEAKER 3]
+────────────────────────────────────────────────────────────────────────────────
+
+Beyond the legal framework, there is an ethical dimension to intellectual
+property that every computing professional must internalize.
+
+Ethics demands more than simply following the law. It demands a genuine respect
+for human creativity, a commitment to fair compensation, and an upholding of
+professional integrity — even when no one is watching.
+
+As computing professionals, our ethical obligations include:
+
+Attributing all borrowed code, algorithms, and designs — not just when required,
+but because it is the right thing to do.
+
+Not distributing pirated software — even internally within your organization.
+"Everyone does it" is not a defense.
+
+Honoring licensing agreements regardless of whether you think enforcement is
+likely. If you agreed to the terms, you are bound by them.
+
+Disclosing conflicts of interest in collaborative or joint development projects.
+
+Advocating for open-source solutions where they serve the public good better
+than proprietary alternatives.
+
+Now, there are also emerging ethical issues that our generation of computing
+professionals will have to grapple with.
+
+Who owns code generated by Artificial Intelligence — the user who prompted it,
+the developer who built the AI, or no one? This question is not yet fully
+answered by Philippine or international law.
+
+Is it ethical — or even legal — to train AI models on copyrighted works without
+consent? This is currently being debated in courts around the world.
+
+Open-source licenses carry real legal obligations. Using GPL-licensed code in a
+commercial product without releasing your source code is not just a license
+violation — it is a breach of contract.
+
+And finally — data privacy intersects directly with IP. Personal data, in some
+contexts, is considered a form of intellectual property. How we collect, store,
+and use that data is both an ethical and legal responsibility.
+
+These are the conversations our generation of computing professionals needs to
+be leading.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 15 — CONCLUSION AND REFLECTION
+[SPEAKER 4]
+────────────────────────────────────────────────────────────────────────────────
+
+And now, we come to the end of our presentation — our Conclusion and Reflection.
+
+Throughout this research, our group has come to appreciate just how deeply
+intellectual property law is woven into the fabric of the computing profession.
+It is not a topic reserved for lawyers. It is something every programmer,
+developer, designer, and IT professional must understand.
+
+Let us summarize our key takeaways:
+
+First — Copyright protects creative expression automatically from the moment
+of creation. Your source code, your digital art, and your written documentation
+are already protected the moment you create them.
+
+Second — Trademarks protect brand identity and prevent consumer confusion.
+Prior use, not just registration, determines true ownership.
+
+Third — Patents protect technical inventions, but they require formal
+application and examination through IPOPHL. You must apply — protection is
+not automatic.
+
+Fourth — Ownership depends heavily on context. Works created during employment
+as part of regular duties typically belong to the employer.
+
+Fifth — Licenses and royalties are the economic backbone of the software
+industry. Understanding them is fundamental to a sustainable career in tech.
+
+Sixth — Plagiarism in any form — whether in code, text, or design — carries
+real academic, professional, and legal consequences.
+
+Seventh — The Philippine courts, as we have seen through ten landmark cases,
+have consistently upheld IP rights and provided clear legal guidance for
+resolving disputes.
+
+And eighth — Ultimately, ethics demands more than legal compliance. It demands
+genuine respect for the work, time, and creativity that go into every
+intellectual creation.
+
+As our closing thought, we would like to leave you with this: The measure of
+a computing professional is not only the quality of their code, but the
+integrity with which they create it.
+
+Thank you very much for your time and attention.
+
+We are now open for questions.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SLIDE 16 — REFERENCES
+[SPEAKER 5 — if Q&A ends; or shown passively during discussion]
+────────────────────────────────────────────────────────────────────────────────
+
+All the information presented today is supported by the following sources:
+
+LAWS AND GOVERNMENT SOURCES:
+- Republic Act No. 8293 — Intellectual Property Code of the Philippines (1997)
+- IPOPHL Official Website — ipophil.gov.ph
+- Supreme Court of the Philippines — sc.judiciary.gov.ph
+- Supreme Court E-Library — elibrary.judiciary.gov.ph
+- WIPO Lex Philippines — wipo.int/wipolex
+
+CASE LAW:
+- G.R. No. 148222 — Pearl & Dean (Phil.) vs. Shoemart (August 15, 2003)
+- G.R. No. 115758 — Kho vs. Court of Appeals (March 19, 2002)
+- G.R. No. 161295 — Jessie Ching vs. William Salinas (June 29, 2005)
+- G.R. No. 167715 — Phil Pharmawealth vs. Pfizer (November 17, 2010)
+- G.R. No. 97343 — Godines vs. Court of Appeals (September 13, 1993)
+- G.R. No. 118708 — Creser Precision Systems vs. CA (February 2, 1998)
+- G.R. No. 205699 — Cyma Restaurant Trademark Case (January 23, 2023)
+- IPV No. 10-2009-00009 — La Concepcion College vs. Catabijan (Feb. 28, 2013)
+- IPOPHL BLA Decision — TVJ vs. TAPE Inc. / Eat Bulaga (December 4, 2023)
+- Makati RTC Decision — EdCrisch International vs. UPFA (November 2020)
+
+ONLINE REFERENCES:
+- Wikipedia — Copyright Law of the Philippines
+- Rappler, GMA News, Manila Bulletin — news reports on TVJ vs. TAPE Inc.
+- Studocu, Jur.ph — case digests and summaries
+- WIPO Lex case collection — wipo.int/wipolex
+
+================================================================================
+END OF SCRIPT
+Total estimated delivery time: 35–45 minutes
+Prepared for: Social Issues and Professional Practices in Computing
+Presentation Date: June 2, 2026
+================================================================================
